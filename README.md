@@ -34,6 +34,19 @@ Two packages are published under **[Releases → v5](../../releases/tag/v5)**:
 
 Full technical details: [`patches/PATCHES_SUMMARY.md`](patches/PATCHES_SUMMARY.md).
 
+## Device Compatibility
+
+### `..._SPFlash.zip` (LAVA Z3 UP 2 **ONLY**)
+- **Do NOT flash on any other device**, even another MT6765 model.
+- Contains LAVA Z3 UP 2's stock `vendor_a` (debloated), `MT6765_Android_scatter.txt`, `logo.bin`, and `vbmeta*.img`. Flashing it on another phone can brick the device.
+
+### `..._arm64_bvN4-gsi.img.gz` (Standalone `system_a` GSI)
+- **Required:** `arm64` AB (system-as-root / dynamic partitions), `system` partition **≥ 2.4 GiB** (`2,550,476,800` B raw), and **Android 11 vendor (`VNDK v30` ONLY)**.
+- **Will NOT boot on Android 10 (`v29`) or Android 12+ (`v31–v34`) vendors** — unused VNDK APEXes were removed to keep the image small.
+- **Best match:** `MT6762` / `MT6765` / MediaTek `4.19` kernel phones with Android 11 (`VNDK 30`) vendor (the `clatd` + `BpfNetMaps` Wi-Fi fixes and smoothness pack apply directly).
+- **Other SoCs (`VNDK 30`):** May boot (kernel/eMMC writes are guarded), but **437 OEM overlays were removed** and `lmkd`, `vsync`, and `60 Hz` settings are tuned specifically for LAVA Z3 UP 2 (3 GB RAM / LCD). Minor cutout, brightness, or BT quirks may occur.
+- Always test on other devices via **DSU Sideloader** first before flashing.
+
 ## Quick Flash Guide
 
 ### Option A — SP Flash Tool (LAVA Z3 UP 2, Recommended)
