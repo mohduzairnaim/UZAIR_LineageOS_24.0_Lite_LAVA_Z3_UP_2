@@ -1,0 +1,6 @@
+*.img
+*.img.gz
+*.img.xz
+*_SPFlash.zip
+super.img
+stock_boot_*.img

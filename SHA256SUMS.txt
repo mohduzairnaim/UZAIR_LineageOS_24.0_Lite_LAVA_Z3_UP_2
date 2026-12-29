@@ -1,0 +1,4 @@
+c40a11175919144eac48df1d0cf44f8175c8944b737cd76cd91aee9256f68fb6  UZAIR_LineageOS_24.0_Lite_v5_arm64_bvN4-gsi.img.gz
+50878df1f0f6dd6028248ffb901479ed4f072c4d7822d73d37e64bd8e4fd56a1  UZAIR_LineageOS_24.0_Lite_v5_LAVA_Z3_UP_2_SPFlash.zip
+f302d58c2e89bbbd1cf485db9d8a346360667267182ba2cda242ca8dc7001587  system_a.img (uncompressed raw GSI inside .img.gz)
+1e9255e2caa0b181aee1603334f2741c3da49d63274a114fa13bddcd61bb39ab  super.img (inside SP Flash ZIP)
